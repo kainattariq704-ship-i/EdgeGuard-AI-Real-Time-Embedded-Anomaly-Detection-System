@@ -77,4 +77,4 @@ This project demonstrates:
 ---
 
 ## Author
-Built for learning & portfolio enhancement.
+Kainat Tariq
